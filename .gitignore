@@ -1,0 +1,41 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/appsettings.*.local.json
+**/secrets.json
+**/local.properties
+*.pfx
+*.p12
+*.key
+*.pem
+*.jks
+*.keystore
+
+# .NET / Visual Studio
+**/bin/
+**/obj/
+.vs/
+**/.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+
+# Flutter / Dart / Android
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/.gradle/
+.idea/
+**/*.iml
+android/local.properties
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
